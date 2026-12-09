@@ -44,3 +44,7 @@ WPT is the main correctness signal; results are deterministic.
 - One feature per PR; follow-ups go in a new PR. Don't implement unrelated features to fix WPT losses. Note the losses in the PR description instead.
 - Search existing PRs before starting on a missing feature (`gh pr list --state all --search <feature>`); there are often stacks already open.
 - Fixes in Taffy/Parley/anyrender/Stylo go upstream in those repos, not patched in Blitz.
+
+## Moved from assistant memory (2026-12-09)
+
+- Builds and checks are paused since 2026-11-24 for memory pressure; run none until the owner resumes them.
